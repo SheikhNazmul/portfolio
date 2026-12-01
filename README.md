@@ -1,6 +1,13 @@
-# Sheikh Nazmul — dark portfolio
+# Sheikh Nazmul — 3D portfolio
 
-Two-page responsive portfolio built with HTML, CSS, and JavaScript. Open index.html locally or publish this directory as a static site.
+Single-page portfolio with a live 3D backdrop, built with plain HTML, CSS and JavaScript (no build step, no dependencies). Open `index.html` locally or publish this directory as a static site.
+
+## How it works
+- `scene.js`: a WebGL point cloud fixed behind the page. It draws a 3D neural network in the hero, morphs into an embedding swirl as you scroll, and becomes a globe with Dhaka lit up at the contact section. It follows the mouse, and it shows a single still frame when the visitor prefers reduced motion. If WebGL is unavailable the page falls back to a gradient background.
+- `script.js`: mobile menu, active-section nav, 3D tilt on project cards, the draggable 3D skills sphere, and contact-form status.
+- `styles.css`: midnight-blue theme, Unbounded + IBM Plex Sans.
+- `about.html` now redirects to the About section on the home page.
+
 
 ## Pages
 - index.html: hero, featured work, about teaser, contact form
