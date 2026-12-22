@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Sheikh Nazmul Islam NiR — AI/ML Engineer in Dhaka building practical machine learning, LLM and full-stack applications.">
-<meta name="theme-color" content="#0b1230">
-<title>Sheikh Nazmul Islam NiR — AI/ML Engineer</title>
+<meta name="description" content="Sheikh Nazmul Islam — Forward Deployed Engineer in Dhaka. I embed with the people who do the work, then build, ship and run the AI agents, automations and software that take it off their hands.">
+<meta name="theme-color" content="#06080c">
+<meta property="og:title" content="Sheikh Nazmul Islam — Forward Deployed Engineer">
+<meta property="og:description" content="AI agents, automations and software, built inside real operations and run after launch.">
+<title>Sheikh Nazmul Islam — Forward Deployed Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script src="scene.js" defer></script>
 <script src="script.js" defer></script>
@@ -16,206 +18,549 @@
 <body>
 <canvas id="latent" aria-hidden="true"></canvas>
 <div class="scene-fallback" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
 
 <header class="nav">
-  <a class="logo" href="#top" aria-label="Back to top">Nazmul<span>.</span></a>
+  <a class="logo" href="#top" aria-label="Back to top"><span class="logo-mark">SN</span><span class="logo-text">Sheikh Nazmul<small>Forward Deployed Engineer</small></span></a>
   <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
   <nav class="nav-links">
+    <a href="#role">The role</a>
+    <a href="#deployments">Case studies</a>
+    <a href="#rules">Field rules</a>
+    <a href="#stack">Stack</a>
     <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#skills">Skills</a>
-    <a href="#journey">Journey</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Contact</a>
   </nav>
 </header>
 
 <main>
+  <!-- HERO -->
   <section class="hero" id="top" data-state="0">
-    <div class="hero-copy">
-      <p class="hello">Hi, I'm</p>
-      <h1>Sheikh<br>Nazmul</h1>
-      <p class="lead">AI/ML engineer in Dhaka. I turn models into products people can actually use: RAG assistants, vision classifiers, prediction tools and the full-stack apps around them.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#work">See my work</a>
-        <a class="btn" href="assets/sheikh-nazmul-cv.pdf" download>Download CV</a>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span>Forward Deployed Engineer · AI systems · Dhaka <span class="clock" data-clock>--:--</span></p>
+        <h1>I go where the problem <em>lives</em>, and ship AI that runs there.</h1>
+        <p class="lead">I'm Sheikh Nazmul Islam. I sit with the people who do the work, internet providers, shop teams, savings-group managers, learn how it really happens, then build, ship and run the agents, automations and software that take it off their hands.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#deployments">See field deployments <span aria-hidden="true">→</span></a>
+          <a class="btn" href="assets/sheikh-nazmul-cv.pdf" download>Download CV</a>
+        </div>
+        <ul class="hero-facts">
+          <li><b>Founder</b><span>One Tap Solution, AI automation</span></li>
+          <li><b>Works in</b><span>Bangla &amp; English, on WhatsApp, Messenger, web</span></li>
+          <li><b>Ships with</b><span>Python, FastAPI, Postgres, n8n, React</span></li>
+        </ul>
       </div>
-      <div class="socials">
-        <a href="https://github.com/SheikhNazmul" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/sheikh-nazmul-islamm-1a649b296" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="mailto:sheikhnazmulislamnir@gmail.com">Email</a>
-      </div>
+
+      <figure class="console tilt" aria-label="The forward deployed loop, written as a console session">
+        <div class="console-bar"><i></i><i></i><i></i><span>~/field · fde loop</span><em>illustration</em></div>
+        <pre class="console-body" data-console aria-hidden="true"></pre>
+        <noscript><pre class="console-body">$ fde run --site your-operation
+[embed]   sit with the team, read the real inbox
+[map]     pick the one workflow worth automating first
+[build]   the smallest version that does real work
+[ship]    in front of real users, read-only first
+[operate] monitor · fix · extend</pre></noscript>
+        <figcaption>The way every engagement runs, from first visit to running in production.</figcaption>
+      </figure>
     </div>
-    <p class="scene-caption">A neural network, drawn in 3D. Scroll and it reshapes itself.</p>
-    <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
+    <a class="scroll-hint" href="#role" aria-label="Scroll to The role"><span></span></a>
   </section>
 
-  <section class="about" id="about" data-state="1">
-    <div class="about-photo tilt">
-      <img src="https://avatars.githubusercontent.com/u/244102160?v=4" alt="Portrait of Sheikh Nazmul" loading="lazy">
-      <div class="photo-tag">Based in Dhaka, Bangladesh</div>
+  <!-- ROLE -->
+  <section class="role" id="role" data-state="1">
+    <div class="section-label"><span>01</span>The role</div>
+    <div class="role-head">
+      <h2>An engineer who <em>embeds</em>, instead of handing over a build and leaving.</h2>
+      <p>A forward deployed engineer works on the customer's side of the table. I learn the exceptions, shortcuts and unwritten rules of an operation, then own the outcome until the system carries real load. Not a deck. Not a ticket queue. Working software, in the place it's needed.</p>
     </div>
-    <div class="about-copy">
-      <h2>Building technology with a clear purpose</h2>
-      <p>I'm Sheikh Nazmul Islam NiR, a Computer Science and Engineering graduate from Daffodil International University with a year of product development and research experience.</p>
-      <p>I like working across the whole journey: understanding the problem, preparing data, training or wiring up a model, and making the result approachable through a clean interface and a reliable API.</p>
-      <ul class="what-i-do">
-        <li><h3>Machine learning</h3><p>Classification, prediction and computer vision with TensorFlow, PyTorch and XGBoost.</p></li>
-        <li><h3>LLM &amp; RAG apps</h3><p>Retrieval pipelines, document Q&amp;A and AI agents that run on local models.</p></li>
-        <li><h3>Full-stack delivery</h3><p>FastAPI backends, React frontends, PostgreSQL, Docker and deployment.</p></li>
-      </ul>
+
+    <div class="contrast">
+      <div><h3>Not a consultant</h3><p>I don't leave a report. I leave a system running in production, and I stay to keep it running.</p></div>
+      <div><h3>Not a ticket-taker</h3><p>I don't wait for a spec. I write it with the people who do the work, then check it with them.</p></div>
+      <div class="on"><h3>An owner of the outcome</h3><p>Discovery, data, models, backend, interface, deployment and support, held by one person end to end.</p></div>
+    </div>
+
+    <div class="loop" data-loop>
+      <div class="loop-ring">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#5cf2b0"/><stop offset="1" stop-color="#7fd6ff"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="150" class="ring-track"/>
+          <circle cx="200" cy="200" r="150" class="ring-progress" pathLength="100"/>
+          <circle cx="200" cy="200" r="104" class="ring-inner"/>
+        </svg>
+        <div class="loop-core"><small>the loop</small><strong data-loop-title>Embed</strong><span data-loop-index>1 / 5</span></div>
+        <button class="loop-node" style="--a:-90deg" data-step="0" aria-pressed="true">Embed</button>
+        <button class="loop-node" style="--a:-18deg" data-step="1" aria-pressed="false">Map</button>
+        <button class="loop-node" style="--a:54deg" data-step="2" aria-pressed="false">Build</button>
+        <button class="loop-node" style="--a:126deg" data-step="3" aria-pressed="false">Ship</button>
+        <button class="loop-node" style="--a:198deg" data-step="4" aria-pressed="false">Operate</button>
+      </div>
+      <div class="loop-detail" aria-live="polite">
+        <p class="loop-kicker" data-loop-kicker>Step 1 · Embed</p>
+        <h3 data-loop-head>Sit with the team and read the real inbox.</h3>
+        <p data-loop-body>Short sessions with the people who do the work. I look at the messages, ledgers, sheets and systems they handle every day, and learn the exceptions nobody writes down.</p>
+        <div class="loop-cols">
+          <div><small>You get</small><p data-loop-get>A shared picture of how the work actually happens.</p></div>
+          <div><small>From my work</small><p data-loop-ex>Small savings groups keep their records in a paper ledger or Excel. That is what Kisti Apa had to replace.</p></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="work" id="work" data-state="1">
+  <!-- CASE STUDIES -->
+  <section class="cases-intro" id="deployments" data-state="1">
+    <div class="section-label"><span>02</span>Case studies</div>
     <div class="section-head">
-      <h2>Selected work</h2>
-      <p>Projects that connect a useful idea to working software. Tilt a card to look around it.</p>
+      <h2>Three systems I'm building and <em>running</em> now.</h2>
+      <p>Each case starts from an operator's day, not from a model. Every one comes with a sample conversation, so you can see the system work the way its users meet it.</p>
+    </div>
+    <nav class="case-index" aria-label="Case studies">
+      <a href="#case-fiberops"><span>01</span><b>FiberOps</b><small>Internet providers</small></a>
+      <a href="#case-jobab"><span>02</span><b>Jobab</b><small>Social-commerce shops</small></a>
+      <a href="#case-airline"><span>03</span><b>Airline Ticket Intelligence</b><small>Airline ticketing</small></a>
+    </nav>
+  </section>
+
+  <!-- CASE 01: FIBEROPS -->
+  <section class="case" id="case-fiberops" data-state="1">
+    <header class="case-head">
+      <p class="case-num">Case 01 <span>/ 03</span></p>
+      <div class="case-title">
+        <p class="case-sector">Internet service providers · Bangladesh · Current focus</p>
+        <h2>FiberOps</h2>
+        <p class="case-sum">A multi-tenant platform that runs a small ISP's support desk, network watch, billing view and field team, with a Bangla AI agent at the front.</p>
+      </div>
+      <dl class="case-meta">
+        <div><dt>My role</dt><dd>Discovery, architecture, backend, agent, dashboard, deployment</dd></div>
+        <div><dt>Users</dt><dd>ISP owners, NOC, support, billing, technicians, subscribers</dd></div>
+        <div><dt>Channels</dt><dd>Phone hotline, WhatsApp, Messenger, web dashboard</dd></div>
+        <div><dt>Status</dt><dd>In pilot with a first ISP · private code</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-row two">
+      <div class="panel">
+        <h4>The field</h4>
+        <p>A small ISP runs support from one hotline. A subscriber calls because the line is down; staff look up the bill in one tool, the router in another, and send a technician by phone. Payments by bKash are matched by hand. The owner hears about an outage late.</p>
+      </div>
+      <div class="panel">
+        <h4>Constraints I designed around</h4>
+        <ul class="rules-list">
+          <li>The ISP's billing software is read through a <b>read-only mirror</b>; the source is never changed without approval</li>
+          <li>The network agent at the ISP connects <b>outbound only</b>: no public IP, no open port</li>
+          <li>Every ISP is a separate tenant: own login, data, agent and dashboard</li>
+          <li>Sensitive network actions need a <b>human's approval</b>, and every action is audit-logged</li>
+        </ul>
+      </div>
     </div>
 
-    <div class="projects">
-      <article class="project featured tilt">
-        <div class="screen depth">
-          <div class="mock chat">
-            <div class="mock-bar"><i></i><i></i><i></i><span>Shop assistant</span></div>
-            <div class="stock"><span>Wireless Mouse <b>৳850</b></span><span>Mechanical Keyboard <b>৳3,200</b></span><span>USB-C Cable <b>৳450</b></span></div>
-            <p class="bubble me">I want to order 2 × Wireless Mouse</p>
-            <p class="bubble bot">Order confirmed — thank you for your order! <small>Saved to database, stock updated</small></p>
-          </div>
+    <div class="case-row demo">
+      <div class="chat" data-chat aria-label="Sample conversation between a subscriber and the FiberOps agent">
+        <div class="chat-head"><span class="avatar">FO</span><div><b>ISP support</b><small>Bangla AI agent · WhatsApp</small></div><em>demo data</em></div>
+        <div class="chat-body">
+          <p class="msg in">01700000002 আমার লাইন চলছে না</p>
+          <p class="msg tool">find_customer → CUST-1002 · get_line_status → suspended · get_bill_status → ৳2000 due</p>
+          <p class="msg out">আপনার সংযোগ বকেয়া বিলের কারণে বন্ধ আছে। বকেয়া ৳২০০০। বিল পরিশোধ করে থাকলে বিকাশের TrxID দিন।</p>
+          <p class="msg in">বিকাশে টাকা পাঠাইছি DEMO9X8K7</p>
+          <p class="msg tool">match_payment → DEMO9X8K7 matched · activate_line → active</p>
+          <p class="msg out">পেমেন্ট মিলেছে, ধন্যবাদ। আপনার লাইন আবার চালু করা হয়েছে। সমস্যা থাকলে জানাবেন, টেকনিশিয়ান পাঠিয়ে দেব।</p>
         </div>
-        <div class="project-body">
-          <h3>AI Shop Assistant + RAG Chatbot</h3>
-          <p>A chat agent that runs a real shop: it shows live stock from PostgreSQL, recognises returning customers by phone and name, takes an order only after the customer confirms, saves it and updates stock. A companion RAG chatbot answers questions from the business's own documents. Everything runs locally on Ollama, so no paid APIs and business data never leaves the shop.</p>
-          <ul class="tags"><li>n8n</li><li>Ollama</li><li>PostgreSQL</li><li>PGVector</li><li>Docker</li></ul>
-          <div class="links"><a href="https://github.com/SheikhNazmul" target="_blank" rel="noreferrer">More on GitHub ↗</a></div>
-        </div>
-      </article>
+        <p class="chat-note">Sample flow from the agent's demo data: identify the subscriber, check line and bill, match the bKash payment, reactivate. Hard cases go to a person with <code>transfer_to_human</code>.</p>
+      </div>
+      <figure class="sysmap" data-map>
+        <figcaption>System map · hover a step</figcaption>
+        <ol class="flow">
+          <li data-node tabindex="0"><b>Subscriber</b><span>Calls the hotline or writes on WhatsApp</span></li>
+          <li data-node tabindex="0" class="hot"><b>Agent core</b><span>Bangla prompt, 8 tools, rule-based fallback if the model is down</span></li>
+          <li data-node tabindex="0"><b>Read-only data</b><span>Billing mirror and router status through the local agent</span></li>
+          <li data-node tabindex="0"><b>Act or hand over</b><span>Match payment, reactivate, open a ticket, or pass to staff</span></li>
+          <li data-node tabindex="0"><b>Owner dashboard</b><span>Incidents, dues, revenue; ask in Bangla, get WhatsApp alerts</span></li>
+        </ol>
+      </figure>
+    </div>
 
-      <article class="project tilt">
-        <div class="screen depth">
-          <div class="mock money">
-            <div class="mock-bar"><i></i><i></i><i></i><span>Moneta</span></div>
-            <small>Available balance</small><strong>৳ 48,250</strong>
-            <div class="bars"><i style="--h:32%"></i><i style="--h:53%"></i><i style="--h:42%"></i><i style="--h:76%"></i><i style="--h:62%"></i><i style="--h:92%"></i><i style="--h:68%"></i></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <h3>Expense Tracker</h3>
-          <p>A full-stack personal finance app for recording income and expenses, managing transactions and reviewing spending on a responsive dashboard.</p>
-          <ul class="tags"><li>React</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li></ul>
-          <div class="links">
-            <a href="https://sheikhnazmul.github.io/expense-tracker-api/" target="_blank" rel="noreferrer">Live site ↗</a>
-            <a href="https://expense-tracker-api-y0p6.onrender.com/docs" target="_blank" rel="noreferrer">API docs ↗</a>
-            <a href="https://github.com/SheikhNazmul/expense-tracker-api" target="_blank" rel="noreferrer">Code ↗</a>
-          </div>
-        </div>
-      </article>
+    <div class="case-row">
+      <h4 class="row-title">What I built: six modules on one platform</h4>
+      <div class="modules">
+        <div><span>M1</span><b>NOC &amp; monitoring</b><p>MikroTik and OLT watched through the outbound-only agent; link-down alerts and AI incident notes.</p></div>
+        <div><span>M2</span><b>Support automation</b><p>Identifies subscribers by ID or mobile, answers bill and package questions, troubleshoots, opens tickets, hands over.</p></div>
+        <div><span>M3</span><b>Billing &amp; payments</b><p>Works on a read-only mirror of the ISP's own billing software; payment matching.</p></div>
+        <div><span>M4</span><b>Management dashboard</b><p>Subscribers by POP, revenue, dues, bandwidth, complaints. Ask "আজকের মোট collection কত?" and get the answer from live numbers.</p></div>
+        <div><span>M5</span><b>Sales &amp; retention</b><p>Leads, follow-ups, feedback, referrals and churn alerts.</p></div>
+        <div><span>M6</span><b>Technician operations</b><p>Automatic job assignment, status tracking, field-visit history, daily reports.</p></div>
+      </div>
+    </div>
 
-      <article class="project tilt">
-        <div class="screen depth">
-          <div class="mock pdf">
-            <div class="mock-bar"><i></i><i></i><i></i><span>Ask your PDF</span></div>
-            <div class="doc"><b>PDF</b><small>research-paper.pdf</small></div>
-            <p class="bubble me">What are the main findings?</p>
-            <p class="bubble bot">The document highlights three key findings… <small>Sources: pages 2, 5</small></p>
-          </div>
-        </div>
-        <div class="project-body">
-          <h3>PDF Question Answering</h3>
-          <p>Upload a PDF and ask questions answered from retrieved passages. Every answer shows its source snippets so readers can check the supporting text.</p>
-          <ul class="tags"><li>FastAPI</li><li>LangChain</li><li>FAISS</li><li>Streamlit</li></ul>
-          <div class="links"><a href="https://github.com/SheikhNazmul/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain" target="_blank" rel="noreferrer">Code ↗</a></div>
-        </div>
-      </article>
+    <div class="case-row two">
+      <div class="panel">
+        <h4>Engineering decisions</h4>
+        <ul>
+          <li><b>Tenant isolation first.</b> Every query is scoped to the ISP from the session; roles for owner, NOC, support, billing, reseller, technician.</li>
+          <li><b>The app always answers.</b> If the language model fails or has no key, a Bangla/English rule engine answers from the same data.</li>
+          <li><b>Voice in Bangla.</b> Replies can be spoken with a Bangla neural voice for the phone line.</li>
+          <li><b>Free stack first.</b> FastAPI on Render, React on Vercel, PostgreSQL, so a small ISP can start without a big bill.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>Honest status</h4>
+        <ul class="status-list">
+          <li class="ok">Agent core, Bangla intents, 8 tools, dashboard, multi-tenant backend</li>
+          <li class="ok">Read-only billing mirror, audit log, role scopes</li>
+          <li class="wip">Router actions behind an interface, to be verified on a pilot router</li>
+          <li class="wip">Speech-to-text and the phone line (SIP / PBX) are next</li>
+        </ul>
+        <ul class="tags"><li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy</li><li>React + TypeScript</li><li>PostgreSQL + pgvector</li><li>MikroTik RouterOS</li><li>WhatsApp</li><li>Bangla TTS</li></ul>
+      </div>
+    </div>
+  </section>
 
-      <article class="project tilt">
-        <div class="screen depth">
-          <div class="mock leaf">
-            <div class="mock-bar"><i></i><i></i><i></i><span>Leaf check</span></div>
-            <div class="leaf-row"><div class="leaf-img"><i></i></div><div><small>Top result of 8 classes</small><b>Leaf spot</b></div></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <h3>Chilli Leaf Disease Classifier</h3>
-          <p>A computer-vision demo that classifies chilli leaf images across eight disease and healthy classes, with an inference notebook and a hosted demo.</p>
-          <ul class="tags"><li>TensorFlow</li><li>EfficientNet</li><li>Gradio</li></ul>
-          <div class="links">
-            <a href="https://huggingface.co/spaces/NazmulNIR/chilli-leaf-disease-detector" target="_blank" rel="noreferrer">Live demo ↗</a>
-            <a href="https://github.com/SheikhNazmul/Chilli-Plant-Disease-Classification" target="_blank" rel="noreferrer">Code ↗</a>
-          </div>
-          <p class="note">Experimental screening demo; the repository does not report measured accuracy.</p>
-        </div>
-      </article>
+  <!-- CASE 02: JOBAB -->
+  <section class="case" id="case-jobab" data-state="1">
+    <header class="case-head">
+      <p class="case-num">Case 02 <span>/ 03</span></p>
+      <div class="case-title">
+        <p class="case-sector">Social-commerce shops · Bangladesh</p>
+        <h2>Jobab</h2>
+        <p class="case-sum">An AI sales assistant that works a shop's whole inbox on Messenger, Instagram, WhatsApp and web chat, quotes from the real catalogue and takes orders.</p>
+      </div>
+      <dl class="case-meta">
+        <div><dt>My role</dt><dd>Product, backend, agent, dashboard, security, deployment</dd></div>
+        <div><dt>Users</dt><dd>Shop owners, their team, customers</dd></div>
+        <div><dt>Channels</dt><dd>Messenger, Instagram, WhatsApp, web chat, post comments</dd></div>
+        <div><dt>Status</dt><dd>Live demo · public code</dd></div>
+      </dl>
+    </header>
 
-      <article class="project tilt">
-        <div class="screen depth">
-          <div class="mock health">
-            <div class="mock-bar"><i></i><i></i><i></i><span>Diabetes checker</span></div>
-            <div class="fields"><span>Glucose <b>128</b></span><span>BMI <b>31.4</b></span><span>Age <b>42</b></span><span>Pregnancies <b>2</b></span></div>
-            <p class="result">Model prediction <small>Educational result, not a diagnosis</small></p>
-          </div>
+    <div class="case-row two">
+      <div class="panel">
+        <h4>The field</h4>
+        <p>A Facebook shop answers the same questions about price, size, stock and delivery all day, across comments, Messenger and WhatsApp. Replies come late at night or not at all, and every slow reply is a lost order.</p>
+      </div>
+      <div class="panel">
+        <h4>Constraints I designed around</h4>
+        <ul class="rules-list">
+          <li>Prices and stock come <b>only from the catalogue</b>, never from the chat</li>
+          <li>An order is placed <b>only after the customer confirms</b> an itemised total; big orders can wait for a person</li>
+          <li>Complaints and refunds go <b>straight to a person</b>; the team can take over any chat</li>
+          <li>Any OpenAI-compatible provider works, so the shop isn't tied to one vendor</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="case-row demo">
+      <div class="chat" data-chat aria-label="Sample conversation between a customer and Jobab">
+        <div class="chat-head"><span class="avatar">J</span><div><b>Shop inbox</b><small>Jobab · Messenger</small></div><em>sample</em></div>
+        <div class="chat-body">
+          <p class="msg in">ভাই কালো টি-শার্ট L সাইজ আছে? দাম কত?</p>
+          <p class="msg tool">search_catalog → in stock · quote → itemised total</p>
+          <p class="msg out">জি, আছে। দাম আর ডেলিভারি চার্জসহ মোট কত হবে নিচে দিলাম। অর্ডার কনফার্ম করবেন?</p>
+          <p class="msg in">হ্যাঁ, কনফার্ম</p>
+          <p class="msg tool">place_order → only after confirmation · order saved</p>
+          <p class="msg out">অর্ডার নেওয়া হয়েছে, ধন্যবাদ! ডেলিভারির আগে আমাদের টিম আপনাকে জানাবে।</p>
+          <p class="msg in">আগের অর্ডারটা ভুল এসেছে</p>
+          <p class="msg tool">complaint → handoff to a person</p>
         </div>
-        <div class="project-body">
-          <h3>Diabetes Prediction</h3>
-          <p>An XGBoost classifier that takes eight clinical input features, applies the saved scaler and returns a prediction through a Gradio interface.</p>
-          <ul class="tags"><li>XGBoost</li><li>scikit-learn</li><li>Gradio</li></ul>
-          <div class="links">
-            <a href="https://huggingface.co/spaces/NazmulNIR/Diabetes_Cheaker" target="_blank" rel="noreferrer">Live demo ↗</a>
-            <a href="https://github.com/SheikhNazmul/diabetes-prediction-ml" target="_blank" rel="noreferrer">Code ↗</a>
-          </div>
-          <p class="note">Educational demo only; outputs are not clinically validated and must not guide medical decisions.</p>
+        <p class="chat-note">Sample conversation. In the real system the quote holds the catalogue's price and stock; the confirm-before-order rule lives in the order service, not in the prompt.</p>
+      </div>
+      <figure class="sysmap" data-map>
+        <figcaption>How a message becomes an order · hover a step</figcaption>
+        <ol class="flow">
+          <li data-node tabindex="0"><b>Webhook</b><span>Signature checked, raw event stored before anything else</span></li>
+          <li data-node tabindex="0"><b>Durable queue</b><span>A worker drains events; repeats are skipped</span></li>
+          <li data-node tabindex="0"><b>Debounce</b><span>A burst of short messages gets one reply</span></li>
+          <li data-node tabindex="0" class="hot"><b>Agent loop</b><span>Model → tools (search, quote, order, lead, complaint, handoff) → model</span></li>
+          <li data-node tabindex="0"><b>Commit, then deliver</b><span>Reply and credit saved in one transaction, then sent</span></li>
+        </ol>
+      </figure>
+    </div>
+
+    <div class="case-row">
+      <h4 class="row-title">What I built</h4>
+      <div class="modules">
+        <div><span>01</span><b>One inbox</b><p>Every channel in one place, live over Server-Sent Events; any chat can be taken over.</p></div>
+        <div><span>02</span><b>Sales agent</b><p>Searches the catalogue, answers, quotes and walks the customer to a finished order.</p></div>
+        <div><span>03</span><b>Comment auto-reply</b><p>Public comments on Facebook and Instagram posts get a reply and, optionally, a private message.</p></div>
+        <div><span>04</span><b>Catalogue</b><p>Products by hand, CSV import or WooCommerce sync.</p></div>
+        <div><span>05</span><b>Leads &amp; complaints</b><p>Interested customers saved for follow-up; complaints sent to a person.</p></div>
+        <div><span>06</span><b>Platform admin</b><p>Shops as tenants with members, roles, credits and an audit log; embeddable chat widget.</p></div>
+      </div>
+    </div>
+
+    <div class="case-row two">
+      <div class="panel">
+        <h4>Engineering decisions</h4>
+        <ul>
+          <li><b>Guardrails in code, not the prompt.</b> Pricing and confirm-before-order hold whatever the model says.</li>
+          <li><b>Never lose a message.</b> Store the webhook first, answer Meta fast, process later.</li>
+          <li><b>Never double-charge.</b> Generate, commit, then deliver.</li>
+          <li><b>Refuses unsafe production config.</b> Dev secrets, debug mode, plain http or a disabled SSRF guard stop it from starting.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>Tested behaviours</h4>
+        <ul class="status-list">
+          <li class="ok">An end-to-end order placed by the AI over web chat</li>
+          <li class="ok">Tenant isolation, CSRF and webhook signatures</li>
+          <li class="ok">The no-quote-no-order rule</li>
+          <li class="ok">Production-config safety checks</li>
+        </ul>
+        <ul class="tags"><li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy async</li><li>Postgres + pgvector</li><li>Alembic</li><li>SSE</li><li>Meta Graph API</li></ul>
+        <div class="links"><a href="https://jobab.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/SheikhNazmul/jobab" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE 03: AIRLINE -->
+  <section class="case" id="case-airline" data-state="1">
+    <header class="case-head">
+      <p class="case-num">Case 03 <span>/ 03</span></p>
+      <div class="case-title">
+        <p class="case-sector">Airline ticketing · Bangladesh domestic &amp; regional routes</p>
+        <h2>Airline Ticket Intelligence</h2>
+        <p class="case-sum">Four ML services behind one API: demand forecasting, dynamic pricing, no-show and flight-delay prediction, each one explaining its answer.</p>
+      </div>
+      <dl class="case-meta">
+        <div><dt>My role</dt><dd>Data design, modelling, API, tests, deployment</dd></div>
+        <div><dt>Users</dt><dd>Revenue managers and operations teams</dd></div>
+        <div><dt>Routes</dt><dd>Dhaka–Chattogram, Cox's Bazar, Kolkata, Bangkok and more</dd></div>
+        <div><dt>Status</dt><dd>Deployed on Render · public code · synthetic data</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-row two">
+      <div class="panel">
+        <h4>The field</h4>
+        <p>A revenue manager won't use a suggested fare they can't explain to their boss. An operations lead can't act on "delay risk 0.4" without knowing why and what to do. The model has to talk the way the desk works.</p>
+      </div>
+      <div class="panel">
+        <h4>Constraints I designed around</h4>
+        <ul class="rules-list">
+          <li>Real airline booking data isn't public, so training data is <b>synthetic and says so</b>, from a seeded generator</li>
+          <li>The generator encodes Thu/Fri peaks, Eid and holiday surges, monsoon dips, winter fog and evening congestion</li>
+          <li>Pricing shows <b>every adjustment</b> it applied, with floor and cap clamps</li>
+          <li>Swapping in real reservation data means replacing one loader; models, API and tests stay</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="case-row demo">
+      <div class="chat api" data-chat aria-label="Sample API exchange with the pricing service">
+        <div class="chat-head"><span class="avatar">✈</span><div><b>Revenue desk ↔ pricing API</b><small>POST /predict/price</small></div><em>from the README</em></div>
+        <div class="chat-body">
+          <p class="msg in">Dhaka → Chattogram, 25 Dec. 155 seats sold, bookings about 2 days out. What should we charge?</p>
+          <p class="msg tool">{"route":"DAC-CGP","departure_date":"2026-12-25","seats_sold":155,"avg_lead_days":2}</p>
+          <p class="msg out">Suggested fare <b>৳9,360</b> against a base fare of ৳5,200. Load factor is 94.5%.<br><span class="why">Why: load ≥ 85%: +10% scarcity premium, plus the late-booking and holiday rules that apply.</span></p>
+          <p class="msg in">And will this flight leave late?</p>
+          <p class="msg out">The delay service returns a probability, a risk band, what to do, and reasons in plain English, like "Winter morning fog season at Dhaka".</p>
         </div>
+        <p class="chat-note">The first exchange uses the request and response shown in the project README. Results come from models trained on synthetic data.</p>
+      </div>
+      <figure class="chart" data-chart>
+        <figcaption>Held-out results <small>synthetic data · numbers written by train.py</small></figcaption>
+        <div class="bars-h">
+          <div class="bar-row"><span>No-show ROC-AUC</span><div class="bar"><i style="--v:.693"></i></div><b>0.693</b></div>
+          <div class="bar-row"><span>Delay ROC-AUC</span><div class="bar"><i style="--v:.699"></i></div><b>0.699</b></div>
+          <div class="bar-row"><span>No-show accuracy</span><div class="bar"><i style="--v:.867"></i></div><b>0.867</b></div>
+          <div class="bar-row"><span>Delay accuracy</span><div class="bar"><i style="--v:.800"></i></div><b>0.800</b></div>
+        </div>
+        <div class="metrics">
+          <div><b>6.79</b><span>passengers demand MAE, mean booked 107.7</span></div>
+          <div><b>৳855</b><span>fare MAE, mean fare ৳10,140</span></div>
+        </div>
+        <p class="chart-note">Base rates: no-show 13.3%, delay over 30 minutes 20.8%. On synthetic data these show pipeline quality, not real-world accuracy.</p>
+      </figure>
+    </div>
+
+    <div class="case-row">
+      <h4 class="row-title">Four services, one app</h4>
+      <div class="modules four">
+        <div><span>01</span><b>Demand forecasting</b><p>How many passengers will book this flight? Gradient-boosted regressor, time-based split.</p></div>
+        <div><span>02</span><b>Dynamic pricing</b><p>What fare to charge now? Fare model plus transparent rules: scarcity, late booking, holiday, floor and cap.</p></div>
+        <div><span>03</span><b>No-show prediction</b><p>Risk band and an action, such as counting the seat toward overbooking.</p></div>
+        <div><span>04</span><b>Delay prediction</b><p>Chance of departing over 30 minutes late, with reasons a person can read.</p></div>
+      </div>
+    </div>
+
+    <div class="case-row two">
+      <div class="panel">
+        <h4>Engineering decisions</h4>
+        <ul>
+          <li><b>Explain, don't just predict.</b> Every endpoint returns the "why" next to the number.</li>
+          <li><b>Train at build time.</b> The Docker image trains the models, so no artifacts live in the repo.</li>
+          <li><b>Honest evaluation.</b> Time-based split for demand and price; metrics written by code, never typed by hand.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>Known limits &amp; next</h4>
+        <ul class="status-list">
+          <li class="wip">Holiday windows are fixed dates; Eid moves every year</li>
+          <li class="wip">No booking-curve features yet</li>
+          <li class="wip">Next: real reservation data, MLflow tracking, scheduled retraining</li>
+        </ul>
+        <ul class="tags"><li>scikit-learn</li><li>HistGradientBoosting</li><li>FastAPI</li><li>Docker</li><li>Render</li></ul>
+        <div class="links"><a href="https://airline-ticket-intelligence.onrender.com" target="_blank" rel="noreferrer">Live service ↗</a><a href="https://github.com/SheikhNazmul/airline-ticket-intelligence" target="_blank" rel="noreferrer">Code ↗</a></div>
+        <p class="note">The free instance sleeps when idle; the first request can take about a minute.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MORE DEPLOYMENTS -->
+  <section class="more" id="more" data-state="1">
+    <div class="section-label"><span>03</span>More field work</div>
+    <div class="more-grid">
+      <article class="more-card tilt">
+        <p class="lab-kind">Savings &amp; micro-lending cooperatives</p>
+        <h3>Kisti Apa</h3>
+        <p>Replaces the paper ledger of a somiti: weekly loan installments, a rotating savings circle with its rules enforced, and a Bangla assistant that answers "কার কত বাকি আছে?" from the live records. The assistant is read-only: it can never create a loan or change a record.</p>
+        <ul class="tags"><li>FastAPI</li><li>PostgreSQL + pgvector</li><li>MCP</li><li>Bangla UI</li></ul>
+        <div class="links"><a href="https://somiti-kisti-agent-frontend.vercel.app" target="_blank" rel="noreferrer">Live app ↗</a><a href="https://somiti-kisti-agent.onrender.com/docs" target="_blank" rel="noreferrer">API docs ↗</a><a href="https://github.com/SheikhNazmul/somiti-kisti-agent" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </article>
+      <article class="more-card tilt">
+        <p class="lab-kind">WhatsApp ordering · proof of concept</p>
+        <h3>Human + AI on one WhatsApp number</h3>
+        <p>An n8n ordering agent on the WhatsApp Cloud API that checks stock, looks up and saves orders, and pauses for a chat the moment a person replies from the phone. The platform limit on co-existence was documented, not worked around. Built as a technical assessment.</p>
+        <ul class="tags"><li>n8n</li><li>WhatsApp Cloud API</li><li>Gemini</li><li>Google Sheets</li></ul>
+        <div class="links"><a href="https://github.com/SheikhNazmul/whatsapp-ai-automation" target="_blank" rel="noreferrer">Code &amp; write-up ↗</a></div>
       </article>
     </div>
   </section>
 
-  <section class="skills" id="skills" data-state="1">
-    <div class="skills-copy">
-      <h2>What I work with</h2>
-      <p>I connect ML models, LLM workflows and backend services into usable applications: inference, retrieval, validation, APIs, interfaces and deployment.</p>
-      <p class="drag-hint">Drag the sphere to spin it.</p>
+  <!-- LAB -->
+  <section class="lab" id="lab" data-state="1">
+    <div class="section-label"><span>04</span>The lab</div>
+    <div class="section-head">
+      <h2>Where the <em>ML</em> foundation comes from.</h2>
+      <p>Earlier builds: models trained, wrapped in APIs and put behind interfaces people can try.</p>
     </div>
-    <div class="tag-sphere" role="list" aria-label="Skills">
-      <span role="listitem">Python</span><span role="listitem">SQL</span><span role="listitem">JavaScript</span><span role="listitem">TypeScript</span><span role="listitem">PyTorch</span><span role="listitem">TensorFlow</span><span role="listitem">scikit-learn</span><span role="listitem">XGBoost</span><span role="listitem">LangChain</span><span role="listitem">FAISS</span><span role="listitem">PGVector</span><span role="listitem">Sentence Transformers</span><span role="listitem">Ollama</span><span role="listitem">n8n</span><span role="listitem">FastAPI</span><span role="listitem">React</span><span role="listitem">Streamlit</span><span role="listitem">Gradio</span><span role="listitem">Docker</span><span role="listitem">PostgreSQL</span><span role="listitem">Prompt engineering</span><span role="listitem">RAG</span><span role="listitem">EfficientNet</span><span role="listitem">Hugging Face</span>
+    <div class="lab-grid">
+      <article class="lab-card tilt">
+        <p class="lab-kind">Local LLM agent</p>
+        <h3>AI Shop Assistant + RAG chatbot</h3>
+        <p>Shows live stock from PostgreSQL, recognises returning customers, takes an order only after the customer confirms. Runs on Ollama, so business data never leaves the shop.</p>
+        <ul class="tags"><li>n8n</li><li>Ollama</li><li>PGVector</li></ul>
+        <div class="links"><a href="https://github.com/SheikhNazmul" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </article>
+      <article class="lab-card tilt">
+        <p class="lab-kind">Retrieval</p>
+        <h3>PDF question answering</h3>
+        <p>Ask a PDF a question; every answer shows the source passages so the reader can check it.</p>
+        <ul class="tags"><li>LangChain</li><li>FAISS</li><li>FastAPI</li></ul>
+        <div class="links"><a href="https://github.com/SheikhNazmul/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </article>
+      <article class="lab-card tilt">
+        <p class="lab-kind">Computer vision</p>
+        <h3>Chilli leaf disease classifier</h3>
+        <p>Classifies chilli leaf images across eight disease and healthy classes, with a hosted demo.</p>
+        <ul class="tags"><li>TensorFlow</li><li>EfficientNet</li><li>Gradio</li></ul>
+        <div class="links"><a href="https://huggingface.co/spaces/NazmulNIR/chilli-leaf-disease-detector" target="_blank" rel="noreferrer">Demo ↗</a><a href="https://github.com/SheikhNazmul/Chilli-Plant-Disease-Classification" target="_blank" rel="noreferrer">Code ↗</a></div>
+        <p class="note">Experimental demo; the repository doesn't report measured accuracy.</p>
+      </article>
+      <article class="lab-card tilt">
+        <p class="lab-kind">Tabular ML</p>
+        <h3>Diabetes prediction</h3>
+        <p>An XGBoost classifier over eight clinical inputs with the saved scaler, served through Gradio.</p>
+        <ul class="tags"><li>XGBoost</li><li>scikit-learn</li><li>Gradio</li></ul>
+        <div class="links"><a href="https://huggingface.co/spaces/NazmulNIR/Diabetes_Cheaker" target="_blank" rel="noreferrer">Demo ↗</a><a href="https://github.com/SheikhNazmul/diabetes-prediction-ml" target="_blank" rel="noreferrer">Code ↗</a></div>
+        <p class="note">Educational demo only, not clinically validated.</p>
+      </article>
+      <article class="lab-card tilt">
+        <p class="lab-kind">Full stack</p>
+        <h3>Expense tracker</h3>
+        <p>Income, expenses and a responsive spending dashboard, with a documented API.</p>
+        <ul class="tags"><li>React</li><li>FastAPI</li><li>PostgreSQL</li></ul>
+        <div class="links"><a href="https://sheikhnazmul.github.io/expense-tracker-api/" target="_blank" rel="noreferrer">Live ↗</a><a href="https://expense-tracker-api-y0p6.onrender.com/docs" target="_blank" rel="noreferrer">API ↗</a><a href="https://github.com/SheikhNazmul/expense-tracker-api" target="_blank" rel="noreferrer">Code ↗</a></div>
+      </article>
     </div>
   </section>
 
-  <section class="journey" id="journey" data-state="1">
-    <h2>Journey so far</h2>
-    <ol class="timeline">
-      <li>
-        <time>1 year</time>
-        <h3>Product development &amp; research</h3>
-        <p class="role">AI/ML Engineer, project and research work</p>
-        <p>Building and exploring Python, deep-learning and LLM-based applications, with a focus on useful product experiences and getting them deployed.</p>
-      </li>
-      <li>
-        <time>May 2026</time>
-        <h3>Daffodil International University</h3>
-        <p class="role">B.Sc. in Computer Science and Engineering</p>
-        <p>Completed undergraduate studies in computer science and engineering.</p>
-      </li>
+  <!-- FIELD RULES -->
+  <section class="rules" id="rules" data-state="1">
+    <div class="section-label"><span>05</span>Field rules</div>
+    <div class="section-head">
+      <h2>What I hold to, <em>on every site</em>.</h2>
+      <p>Each rule came out of a real system above. They are why operators can let the AI near their customers.</p>
+    </div>
+    <ol class="rule-grid">
+      <li><span class="rule-n">R1</span><h3>Read-only before write</h3><p>Routers, billing and ledgers are read with the least access that works. The Kisti Apa assistant can't change a single record.</p></li>
+      <li><span class="rule-n">R2</span><h3>A person confirms what costs money</h3><p>No order without an itemised total the customer agreed to. Big orders can wait for a human.</p></li>
+      <li><span class="rule-n">R3</span><h3>Ground it in their data</h3><p>Prices from the catalogue, answers from the rule book, never from the model's memory.</p></li>
+      <li><span class="rule-n">R4</span><h3>Speak the user's language</h3><p>Bangla first where the users are, English where the buyers are, both where both are.</p></li>
+      <li><span class="rule-n">R5</span><h3>Know when to step aside</h3><p>Complaints, refunds and a human replying from the phone all hand the chat back to a person.</p></li>
+      <li><span class="rule-n">R6</span><h3>Be honest about the data</h3><p>Synthetic data is labelled. A demo with no accuracy report says so. A platform limit is documented, not hidden.</p></li>
     </ol>
   </section>
 
+  <!-- STACK -->
+  <section class="stack" id="stack" data-state="1">
+    <div class="section-label"><span>06</span>Deployment stack</div>
+    <div class="stack-grid">
+      <div class="stack-copy">
+        <h2>One person, <em>every layer</em>.</h2>
+        <p>An FDE can't stop at the model. These are the layers I build and run for a deployment, from the channel a customer writes in to the server it runs on.</p>
+        <p class="drag-hint">Hover or tap a layer to see the tools.</p>
+        <div class="layer-detail" aria-live="polite"><small data-layer-name>Channels</small><p data-layer-tools>WhatsApp Cloud API · Facebook Messenger · Instagram · Page comments · Telegram · Web chat · Voice</p></div>
+      </div>
+      <div class="iso" data-iso>
+        <button class="iso-layer" style="--i:4" data-tools="WhatsApp Cloud API · Facebook Messenger · Instagram · Page comments · Telegram · Web chat · Voice" aria-pressed="true">Channels</button>
+        <button class="iso-layer" style="--i:3" data-tools="LLM agents with tools · RAG · LangChain · Ollama · Prompt engineering · Bangla text-to-speech · MCP" aria-pressed="false">Agents &amp; LLMs</button>
+        <button class="iso-layer" style="--i:2" data-tools="n8n · Webhooks · REST APIs · Scheduled jobs · Google Sheets" aria-pressed="false">Automation</button>
+        <button class="iso-layer" style="--i:1" data-tools="Python · FastAPI · SQLAlchemy · PostgreSQL · pgvector · FAISS · PyTorch · TensorFlow · scikit-learn · XGBoost" aria-pressed="false">Backend, data &amp; ML</button>
+        <button class="iso-layer" style="--i:0" data-tools="Docker · GitHub · Render · Vercel · Netlify · Hugging Face Spaces · React dashboards" aria-pressed="false">Delivery</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" data-state="1">
+    <div class="section-label"><span>07</span>About</div>
+    <div class="about-grid">
+      <div class="about-photo tilt">
+        <img src="https://avatars.githubusercontent.com/u/244102160?v=4" alt="Portrait of Sheikh Nazmul Islam" loading="lazy">
+        <div class="photo-tag">Dhaka, Bangladesh</div>
+      </div>
+      <div class="about-copy">
+        <h2>Sheikh Nazmul Islam <em>NiR</em></h2>
+        <p>I'm a Computer Science and Engineering graduate from Daffodil International University. I started in machine learning, training classifiers and building retrieval apps, and kept going until the models were inside products people use.</p>
+        <p>Today I run One Tap Solution, an AI automation practice that works the forward deployed way: inside the client's tools, next to their people, until the system carries real load.</p>
+        <ol class="timeline">
+          <li><time>Now</time><div><h3>Founder, One Tap Solution</h3><p>Forward deployed AI delivery: n8n automation, WhatsApp assistants, agents and the software around them. Building FiberOps.</p></div></li>
+          <li><time>2026</time><div><h3>Field products</h3><p>Jobab for social-commerce shops, Kisti Apa for savings groups, airline ML services.</p></div></li>
+          <li><time>May 2026</time><div><h3>B.Sc. in CSE</h3><p>Daffodil International University.</p></div></li>
+          <li><time>Before</time><div><h3>ML research &amp; projects</h3><p>About a year of product development and research in Python, deep learning and LLM apps.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
   <section class="contact" id="contact" data-state="2">
     <div class="contact-card">
-      <h2>Let's build something</h2>
-      <p>Have a project or a role in mind? Write to <a href="mailto:sheikhnazmulislamnir@gmail.com">sheikhnazmulislamnir@gmail.com</a> or use the form.</p>
-      <form class="contact-form" action="mailto:sheikhnazmulislamnir@gmail.com" method="post" enctype="text/plain">
-        <label>Your name<input name="name" required minlength="2" autocomplete="name"></label>
-        <label>Your email<input type="email" name="email" required autocomplete="email"></label>
-        <label>Message<textarea name="message" required minlength="10" rows="5"></textarea></label>
-        <button class="btn primary" type="submit">Send message</button>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
+      <div class="section-label"><span>08</span>Contact</div>
+      <h2>Have an operation that runs on <em>copy-paste</em>?</h2>
+      <p>Tell me one workflow that eats your team's week and which tools it touches. I'll reply with how I'd approach it and what the first working version would do.</p>
+      <div class="contact-row">
+        <a class="btn primary" href="mailto:sheikhnazmulislamnir@gmail.com?subject=A%20workflow%20to%20deploy">sheikhnazmulislamnir@gmail.com</a>
+        <button class="btn" type="button" data-copy="sheikhnazmulislamnir@gmail.com">Copy address</button>
+        <span class="copy-status" aria-live="polite"></span>
+      </div>
+      <ul class="contact-links">
+        <li><a href="https://github.com/SheikhNazmul" target="_blank" rel="noreferrer"><small>GitHub</small>SheikhNazmul</a></li>
+        <li><a href="https://www.linkedin.com/in/sheikh-nazmul-islamm-1a649b296" target="_blank" rel="noreferrer"><small>LinkedIn</small>Sheikh Nazmul Islam</a></li>
+        <li><a href="https://one-tap-solution-beryl.vercel.app" target="_blank" rel="noreferrer"><small>Practice</small>One Tap Solution</a></li>
+        <li><a href="https://www.youtube.com/@TheAI_AutomationNiRzShow" target="_blank" rel="noreferrer"><small>YouTube</small>AI automation walkthroughs</a></li>
+      </ul>
     </div>
-    <p class="globe-caption">That glowing point is Dhaka.</p>
+    <p class="globe-caption">The glowing point is Dhaka. The work goes anywhere.</p>
   </section>
 </main>
 
 <footer>
-  <span>© 2026 Sheikh Nazmul Islam NiR</span>
-  <a href="#top">Back to top</a>
+  <span>© 2026 Sheikh Nazmul Islam</span>
+  <span class="foot-mid">Forward Deployed Engineer</span>
+  <a href="#top">Back to top ↑</a>
 </footer>
 </body>
 </html>

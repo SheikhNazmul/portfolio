@@ -82,7 +82,7 @@
       float hot = aInfo.y;
       float dhaka = step(0.9, hot) * uW.z;
       gl_PointSize = uPx * (1.3 + 2.4 * depth) * (1.0 + hot * 0.8 + dhaka * (1.2 + 0.6 * sin(uTime * 3.0)));
-      vCol = mix(vec3(0.50, 0.84, 1.0), vec3(1.0, 0.71, 0.28), clamp(hot * 1.4, 0.0, 1.0));
+      vCol = mix(mix(vec3(0.36, 0.95, 0.69), vec3(0.50, 0.84, 1.0), aInfo.x), vec3(1.0, 0.71, 0.28), clamp(hot * 1.4, 0.0, 1.0));
       vA = (0.28 + 0.72 * depth) * tw * uBright;
     }`;
   const ptFS = `
@@ -94,7 +94,7 @@
     void main(){ float depth; gl_Position = project(aP, depth); vD = depth; }`;
   const lnFS = `
     precision mediump float; uniform float uLineA; varying float vD;
-    void main(){ gl_FragColor = vec4(0.62, 0.78, 1.0, uLineA * (0.25 + 0.75 * vD)); }`;
+    void main(){ gl_FragColor = vec4(0.45, 0.92, 0.75, uLineA * (0.25 + 0.75 * vD)); }`;
 
   function program(vs, fs) {
     const pr = gl.createProgram();
